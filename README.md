@@ -8,7 +8,7 @@
 
 This project brings the KBY-AI Face SDK to the web with JavaScript. It automatically detects and captures high-quality face images in the browser, without manual intervention, for identity verification and digital onboarding.
 
-Try the [live face capture demo](https://kby-ai.github.io/facecapture-web/).
+Try the [live face capture demo](https://kby-ai.github.io/FaceCapture-Web/).
 
 ## Resources
 
